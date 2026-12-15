@@ -1,0 +1,8 @@
+# Python 3.10.12 — the environment the notebook was executed in
+numpy
+pandas==2.3.3
+matplotlib==3.10.9
+seaborn==0.13.2
+scikit-learn==1.7.2
+imbalanced-learn==0.14.2
+jupyter
