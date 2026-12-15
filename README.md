@@ -101,12 +101,13 @@ Contract type is the dominant signal: being on a one- or two-year contract is wh
 ├── telco_churn_prediction.ipynb                      # the full workflow, executed with outputs
 ├── WA_Fn-UseC_-Telco-Customer-Churn.csv              # the dataset
 ├── requirements.txt
-└── .gitignore
+├── .gitignore
+└── LICENSE                                           # MIT
 ```
 
 ## How to run it
 
-1. Python 3.10 (the notebook was run on 3.10.12; the pinned package versions in `requirements.txt` are the ones it was run with).
+1. Python 3.10 (the notebook was run on 3.10.12). The pinned versions in `requirements.txt` are the ones it ran with; `numpy` and `jupyter` are unpinned because their versions were not recorded.
 2. Install the dependencies:
    ```bash
    pip install -r requirements.txt
