@@ -152,6 +152,6 @@ The split, the imputation, the encoding, the scaling and SMOTE are all fitted on
 
 ## Author
 
-[Abdelrahman Fathallah](https://github.com/abdalrahman-alwakel), business administration and finance student at Alexandria University, learning machine learning with Python.
+[Abdelrahman Fathallah](https://github.com/abdalrahman-alwakel), business administration student at Alexandria University, learning machine learning with Python.
 
 Dataset: IBM Telco Customer Churn, released for public use. Code and figures: MIT license.
